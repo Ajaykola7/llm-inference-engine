@@ -1,0 +1,94 @@
+{
+ "threads": 5,
+ "capacity_requests_per_second": 15.530396886648727,
+ "mean_length": 163.84666666666666,
+ "loads": {
+  "0.5": {
+   "One at a time": {
+    "mean_latency": 22.33328900329765,
+    "p95_latency": 41.590371395649434,
+    "mean_first_token": 21.903225006970974,
+    "p95_first_token": 41.18735283494951,
+    "tokens_per_second": 368.73341740426247,
+    "mean_length": 160.32666666666665,
+    "seconds": 65.30812150409605
+   },
+   "Static batches of up to 16": {
+    "mean_latency": 1.4483695606709368,
+    "p95_latency": 2.0660645670305957,
+    "mean_first_token": 0.5360350943042721,
+    "p95_first_token": 1.0688824884564194,
+    "tokens_per_second": 1080.5630923328401,
+    "mean_length": 162.43333333333334,
+    "seconds": 22.635990278095367
+   },
+   "Continuous batching, 16 slots": {
+    "mean_latency": 1.0109165350710756,
+    "p95_latency": 1.4052926311727707,
+    "mean_first_token": 0.00951969373773326,
+    "p95_first_token": 0.01203183124791711,
+    "tokens_per_second": 1058.4716822554685,
+    "mean_length": 154.58666666666667,
+    "seconds": 21.994618928095637
+   }
+  },
+  "0.8": {
+   "One at a time": {
+    "mean_latency": 26.60623086201137,
+    "p95_latency": 49.12824210972597,
+    "mean_first_token": 26.172189401564694,
+    "p95_first_token": 48.73576860772589,
+    "tokens_per_second": 365.4770499801415,
+    "mean_length": 160.32666666666665,
+    "seconds": 66.09227204876902
+   },
+   "Static batches of up to 16": {
+    "mean_latency": 1.665489292424078,
+    "p95_latency": 2.4682879253351744,
+    "mean_first_token": 0.6959936820640489,
+    "p95_first_token": 1.351091741687687,
+    "tokens_per_second": 1461.463347644194,
+    "mean_length": 156.20666666666668,
+    "seconds": 16.323163507768474
+   },
+   "Continuous batching, 16 slots": {
+    "mean_latency": 1.1248460618637997,
+    "p95_latency": 1.4997250638188635,
+    "mean_first_token": 0.022398148023787156,
+    "p95_first_token": 0.09184106038666637,
+    "tokens_per_second": 1548.7470644585298,
+    "mean_length": 157.9,
+    "seconds": 15.58360988776818
+   }
+  },
+  "0.95": {
+   "One at a time": {
+    "mean_latency": 28.618322674846496,
+    "p95_latency": 52.981566582434844,
+    "mean_first_token": 28.183140943313205,
+    "p95_first_token": 52.55320238203476,
+    "tokens_per_second": 364.52952964880063,
+    "mean_length": 160.32666666666665,
+    "seconds": 66.05942376725793
+   },
+   "Static batches of up to 16": {
+    "mean_latency": 2.273557721497387,
+    "p95_latency": 3.182431200742829,
+    "mean_first_token": 1.301037088370778,
+    "p95_first_token": 2.14489400059508,
+    "tokens_per_second": 1842.9355670601462,
+    "mean_length": 159.27333333333334,
+    "seconds": 13.050273215265046
+   },
+   "Continuous batching, 16 slots": {
+    "mean_latency": 1.1450810908365154,
+    "p95_latency": 1.4739032901293658,
+    "mean_first_token": 0.11510203865668335,
+    "p95_first_token": 0.3399007664385397,
+    "tokens_per_second": 2098.953899495014,
+    "mean_length": 158.86666666666667,
+    "seconds": 11.439990965262874
+   }
+  }
+ }
+}

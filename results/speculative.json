@@ -1,0 +1,227 @@
+{
+ "threads": 5,
+ "draft": {
+  "Greedy": {
+   "cost_ratio": 0.29188503995765264,
+   "rows": {
+    "target alone": {
+     "tokens_per_second": 326.3968191541978,
+     "target_log_likelihood": -0.5287509590649148
+    },
+    "draft alone": {
+     "tokens_per_second": 1118.237574634014,
+     "target_log_likelihood": -0.8114919505380809
+    },
+    "gamma 1": {
+     "tokens_per_second": 325.6817288596152,
+     "acceptance": 0.7607212475633528,
+     "tokens_per_target_call": 1.7543859649122806,
+     "target_log_likelihood": -0.5287509590649148,
+     "predicted_speedup": 1.36290861268977
+    },
+    "gamma 2": {
+     "tokens_per_second": 352.91681683710254,
+     "acceptance": 0.7643805309734514,
+     "tokens_per_target_call": 2.33160621761658,
+     "target_log_likelihood": -0.5287509590649148,
+     "predicted_speedup": 1.4829539697014007
+    },
+    "gamma 3": {
+     "tokens_per_second": 372.2904831266528,
+     "acceptance": 0.7568988173455979,
+     "tokens_per_target_call": 2.73972602739726,
+     "target_log_likelihood": -0.5287509590649148,
+     "predicted_speedup": 1.4733085929061787
+    },
+    "gamma 4": {
+     "tokens_per_second": 374.4518538560689,
+     "acceptance": 0.7583100341721032,
+     "tokens_per_target_call": 3.053435114503817,
+     "target_log_likelihood": -0.5287509590649148,
+     "predicted_speedup": 1.4302214827938355
+    },
+    "gamma 6": {
+     "tokens_per_second": 353.38150742862916,
+     "acceptance": 0.76,
+     "tokens_per_target_call": 3.4648700673724737,
+     "target_log_likelihood": -0.5287509590649148,
+     "predicted_speedup": 1.2926387489127504
+    },
+    "gamma 8": {
+     "tokens_per_second": 319.6504172903271,
+     "acceptance": 0.7610999713549126,
+     "tokens_per_target_call": 3.7267080745341614,
+     "target_log_likelihood": -0.5287509590649148,
+     "predicted_speedup": 1.147537094633285
+    }
+   }
+  },
+  "Temperature 0.8, top 40": {
+   "cost_ratio": 0.30961401392964033,
+   "rows": {
+    "target alone": {
+     "tokens_per_second": 335.0490702332826,
+     "target_log_likelihood": -1.0242297600438037
+    },
+    "draft alone": {
+     "tokens_per_second": 1082.150856096011,
+     "target_log_likelihood": -1.6321281962358127
+    },
+    "gamma 1": {
+     "tokens_per_second": 316.740146757265,
+     "acceptance": 0.7419354838709677,
+     "tokens_per_target_call": 1.7332691381800673,
+     "target_log_likelihood": -1.0195524646645198,
+     "predicted_speedup": 1.3301136558886533
+    },
+    "gamma 2": {
+     "tokens_per_second": 346.88897002371374,
+     "acceptance": 0.7432629278951202,
+     "tokens_per_target_call": 2.284263959390863,
+     "target_log_likelihood": -1.0027155019449248,
+     "predicted_speedup": 1.417776044127279
+    },
+    "gamma 3": {
+     "tokens_per_second": 357.2672154098844,
+     "acceptance": 0.7358674463937622,
+     "tokens_per_target_call": 2.6686434395848777,
+     "target_log_likelihood": -1.027558813306707,
+     "predicted_speedup": 1.3872785695258367
+    },
+    "gamma 4": {
+     "tokens_per_second": 354.42079935882833,
+     "acceptance": 0.7406837080381891,
+     "tokens_per_target_call": 2.960526315789474,
+     "target_log_likelihood": -0.9805489722933088,
+     "predicted_speedup": 1.3386994155282683
+    },
+    "gamma 6": {
+     "tokens_per_second": 324.9516469038378,
+     "acceptance": 0.7425394967817437,
+     "tokens_per_target_call": 3.321033210332103,
+     "target_log_likelihood": -1.012288789816912,
+     "predicted_speedup": 1.1900087381546816
+    },
+    "gamma 8": {
+     "tokens_per_second": 298.90831107469756,
+     "acceptance": 0.7452319954454882,
+     "tokens_per_target_call": 3.582089552238806,
+     "target_log_likelihood": -0.9984453296224208,
+     "predicted_speedup": 1.0488795107622184
+    }
+   }
+  },
+  "Temperature 1": {
+   "cost_ratio": 0.295734635737681,
+   "rows": {
+    "target alone": {
+     "tokens_per_second": 326.7267643841392,
+     "target_log_likelihood": -1.6588757553617512
+    },
+    "draft alone": {
+     "tokens_per_second": 1104.7970880013813,
+     "target_log_likelihood": -2.693375659305724
+    },
+    "gamma 1": {
+     "tokens_per_second": 318.0853383202058,
+     "acceptance": 0.7123872804935928,
+     "tokens_per_target_call": 1.7085904129093499,
+     "target_log_likelihood": -1.6227164756528232,
+     "predicted_speedup": 1.3215570790995372
+    },
+    "gamma 2": {
+     "tokens_per_second": 340.66328212415493,
+     "acceptance": 0.7111991357580122,
+     "tokens_per_target_call": 2.1951219512195124,
+     "target_log_likelihood": -1.7250828871827268,
+     "predicted_speedup": 1.3930544473571242
+    },
+    "gamma 3": {
+     "tokens_per_second": 354.4761668749237,
+     "acceptance": 0.721646143875567,
+     "tokens_per_target_call": 2.5936599423631126,
+     "target_log_likelihood": -1.6601964982439552,
+     "predicted_speedup": 1.3873610749747798
+    },
+    "gamma 4": {
+     "tokens_per_second": 351.8659099194158,
+     "acceptance": 0.7197062423500612,
+     "tokens_per_target_call": 2.830188679245283,
+     "target_log_likelihood": -1.650534914395319,
+     "predicted_speedup": 1.3187613146090396
+    },
+    "gamma 6": {
+     "tokens_per_second": 317.5139154332113,
+     "acceptance": 0.7176060429982568,
+     "tokens_per_target_call": 3.1358885017421603,
+     "target_log_likelihood": -1.5934632441508518,
+     "predicted_speedup": 1.1512864383330357
+    },
+    "gamma 8": {
+     "tokens_per_second": 283.3151386501882,
+     "acceptance": 0.7192733465796196,
+     "tokens_per_target_call": 3.3088235294117645,
+     "target_log_likelihood": -1.6345062416605167,
+     "predicted_speedup": 1.003789115517986
+    }
+   }
+  }
+ },
+ "draft-small": {
+  "Temperature 0.8, top 40": {
+   "cost_ratio": 0.21343174813671517,
+   "rows": {
+    "target alone": {
+     "tokens_per_second": 336.50154469907744,
+     "target_log_likelihood": -1.0242297600438037
+    },
+    "draft alone": {
+     "tokens_per_second": 1576.62366370878,
+     "target_log_likelihood": -1.7325668803388758
+    },
+    "gamma 1": {
+     "tokens_per_second": 331.6462519206118,
+     "acceptance": 0.6933895921237694,
+     "tokens_per_target_call": 1.6877637130801688,
+     "target_log_likelihood": -0.9519323522204047,
+     "predicted_speedup": 1.3955375691496892
+    },
+    "gamma 2": {
+     "tokens_per_second": 371.31839264158674,
+     "acceptance": 0.7000710732054015,
+     "tokens_per_target_call": 2.188449848024316,
+     "target_log_likelihood": -0.9921959449034511,
+     "predicted_speedup": 1.534954525407987
+    },
+    "gamma 3": {
+     "tokens_per_second": 388.7141769770027,
+     "acceptance": 0.702346512375442,
+     "tokens_per_target_call": 2.5157232704402515,
+     "target_log_likelihood": -1.0606348807195203,
+     "predicted_speedup": 1.5497808052844182
+    },
+    "gamma 4": {
+     "tokens_per_second": 391.29111691241314,
+     "acceptance": 0.7021212121212121,
+     "tokens_per_target_call": 2.769230769230769,
+     "target_log_likelihood": -1.0570885032863024,
+     "predicted_speedup": 1.501972306952366
+    },
+    "gamma 6": {
+     "tokens_per_second": 355.52773365814386,
+     "acceptance": 0.6881472957422324,
+     "tokens_per_target_call": 2.93398533007335,
+     "target_log_likelihood": -1.0244611057676776,
+     "predicted_speedup": 1.3033098914168684
+    },
+    "gamma 8": {
+     "tokens_per_second": 324.06744248562416,
+     "acceptance": 0.6963780418788907,
+     "tokens_per_target_call": 3.1088082901554404,
+     "target_log_likelihood": -1.057540928802174,
+     "predicted_speedup": 1.1696319551645082
+    }
+   }
+  }
+ }
+}

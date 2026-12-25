@@ -1,0 +1,9 @@
+{
+ "threads": 5,
+ "Read the whole prompt every time": {
+  "milliseconds_to_first_token": 11.098812499994892
+ },
+ "Reuse the shared prefix": {
+  "milliseconds_to_first_token": 4.257583000025988
+ }
+}

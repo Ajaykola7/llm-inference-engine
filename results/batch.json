@@ -1,0 +1,31 @@
+{
+ "threads": 5,
+ "1": {
+  "tokens_per_second": 433.54926118802814,
+  "milliseconds_per_step": 2.3065429687499917
+ },
+ "2": {
+  "tokens_per_second": 497.62574785909015,
+  "milliseconds_per_step": 4.019084640625003
+ },
+ "4": {
+  "tokens_per_second": 935.6331879325267,
+  "milliseconds_per_step": 4.275179687499992
+ },
+ "8": {
+  "tokens_per_second": 1632.255537255555,
+  "milliseconds_per_step": 4.901193359375
+ },
+ "16": {
+  "tokens_per_second": 2698.473574691564,
+  "milliseconds_per_step": 5.929277999999982
+ },
+ "32": {
+  "tokens_per_second": 4103.35526431128,
+  "milliseconds_per_step": 7.798496093749996
+ },
+ "64": {
+  "tokens_per_second": 5811.492897171678,
+  "milliseconds_per_step": 11.01266079687499
+ }
+}
