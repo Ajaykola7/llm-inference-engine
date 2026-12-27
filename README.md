@@ -45,7 +45,7 @@ serve (15.5 requests a second; stories average 164 tokens). Times in seconds:
 | 50% | Continuous batching, 16 slots | **0.01** | **1.01** | **1.41** |
 | 80% | One at a time | 26.2 | 26.6 | 49.1 |
 | 80% | Static batches of up to 16 | 0.70 | 1.67 | 2.47 |
-| 80% | Continuous batching, 16 slots | **0.02** | **1.13** | **1.50** |
+| 80% | Continuous batching, 16 slots | **0.02** | **1.12** | **1.50** |
 | 95% | One at a time | 28.2 | 28.6 | 53.0 |
 | 95% | Static batches of up to 16 | 1.30 | 2.27 | 3.18 |
 | 95% | Continuous batching, 16 slots | **0.12** | **1.15** | **1.47** |
@@ -78,7 +78,7 @@ takes 11.1 ms to the first token (median), copying the saved prefix into the slo
   without drafting, and at temperature 0.8 it is -1.024 alone and -0.98 to -1.03 with drafting, against -1.632 for
   the draft model's own text.
 
-**Found along the way: the weight layout.** A pass of the large model over 2 to 9 tokens first took 5.5 to 6.2 ms,
+**Found along the way: the weight layout.** A pass of the large model over 2 to 9 tokens first took 5.5 to 6.1 ms,
 more than twice a one-token pass. The cause was the layout of the weights: on this CPU, a matrix product with a
 weight stored as `nn.Linear` stores it, (out, in), is quick for one row and slows down sharply from two rows on,
 while the same product with the weight stored (in, out) does not. The engine now keeps a second copy of each weight
